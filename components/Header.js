@@ -19,8 +19,8 @@ export default function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <Link href="/" className="flex items-center gap-2 font-display text-lg font-bold uppercase tracking-wide">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <polygon points="12,2 20,7 20,17 12,22 4,17 4,7" stroke="#E8590C" strokeWidth="1.6" />
-            <circle cx="12" cy="12" r="3.4" stroke="#E8590C" strokeWidth="1.6" />
+            <polygon points="12,2 20,7 20,17 12,22 4,17 4,7" stroke="#C9A227" strokeWidth="1.6" />
+            <circle cx="12" cy="12" r="3.4" stroke="#C9A227" strokeWidth="1.6" />
           </svg>
           <span>Pepetornillos</span>
         </Link>

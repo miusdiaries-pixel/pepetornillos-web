@@ -7,8 +7,8 @@ html {
 }
 
 body {
-  background-color: #EEEFF1;
-  color: #1C1F24;
+  background-color: #EEF3FB;
+  color: #0F2A5C;
 }
 
 .hex-corner {
@@ -16,12 +16,12 @@ body {
 }
 
 .bolt-divider {
-  background-image: radial-gradient(circle, #565C66 1.5px, transparent 1.5px);
+  background-image: radial-gradient(circle, #3868B8 1.5px, transparent 1.5px);
   background-size: 10px 10px;
 }
 
 *:focus-visible {
-  outline: 2px solid #E8590C;
+  outline: 2px solid #C9A227;
   outline-offset: 2px;
 }
 

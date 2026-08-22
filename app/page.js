@@ -46,9 +46,9 @@ export default async function HomePage() {
           </div>
           <div className="hidden justify-self-end md:block">
             <svg width="260" height="260" viewBox="0 0 200 200" fill="none">
-              <polygon points="100,10 175,52.5 175,147.5 100,190 25,147.5 25,52.5" stroke="#3A3F47" strokeWidth="2" />
-              <polygon points="100,40 148,67.5 148,132.5 100,160 52,132.5 52,67.5" stroke="#E8590C" strokeWidth="2.5" />
-              <circle cx="100" cy="100" r="24" stroke="#8B909A" strokeWidth="2" />
+              <polygon points="100,10 175,52.5 175,147.5 100,190 25,147.5 25,52.5" stroke="#3868B8" strokeWidth="2" />
+              <polygon points="100,40 148,67.5 148,132.5 100,160 52,132.5 52,67.5" stroke="#C9A227" strokeWidth="2.5" />
+              <circle cx="100" cy="100" r="24" stroke="#7C9CD6" strokeWidth="2" />
             </svg>
           </div>
         </div>

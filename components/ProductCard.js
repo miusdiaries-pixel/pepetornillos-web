@@ -14,7 +14,7 @@ export default function ProductCard({ product }) {
           <img src={product.images[0]} alt={product.name} className="h-full w-full object-cover" />
         ) : (
           <div className="flex h-full w-full items-center justify-center">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#8B909A" strokeWidth="1.2">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#7C9CD6" strokeWidth="1.2">
               <polygon points="12,2 20,7 20,17 12,22 4,17 4,7" />
               <circle cx="12" cy="12" r="3" />
             </svg>
