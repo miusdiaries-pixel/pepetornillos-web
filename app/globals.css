@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #EEEFF1;
+  color: #1C1F24;
+}
+
+.hex-corner {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+}
+
+.bolt-divider {
+  background-image: radial-gradient(circle, #565C66 1.5px, transparent 1.5px);
+  background-size: 10px 10px;
+}
+
+*:focus-visible {
+  outline: 2px solid #E8590C;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
