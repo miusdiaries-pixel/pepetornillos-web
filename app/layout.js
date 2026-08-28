@@ -10,8 +10,8 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-mono' })
 
 export const metadata = {
-  title: 'Pepetornillos — Tornillería Automotriz Original',
-  description: 'Repuestos, tornillería y autopartes originales en Bogotá. Catálogo en línea, pedidos, pagos y envíos a todo el país.',
+  title: 'Pepe Autornillos — Repuestos y Autopartes en Bogotá',
+  description: 'Todo tipo de repuestos, autopartes, correas y tornillería automotriz. Si no lo tenemos, lo conseguimos. Cotiza directo por WhatsApp.',
 }
 
 export default function RootLayout({ children }) {

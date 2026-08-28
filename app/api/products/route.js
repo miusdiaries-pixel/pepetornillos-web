@@ -21,12 +21,10 @@ export async function GET(req) {
   await connectDB()
   const { searchParams } = new URL(req.url)
   const category = searchParams.get('category')
-  const q = searchParams.get('q')
   const all = searchParams.get('all')
 
   const filter = all ? {} : { active: true }
   if (category) filter.category = category
-  if (q) filter.name = { $regex: q, $options: 'i' }
 
   const products = await Product.find(filter).sort({ createdAt: -1 }).lean()
   return NextResponse.json(products)
@@ -39,8 +37,8 @@ export async function POST(req) {
   await connectDB()
   const body = await req.json()
 
-  if (!body.name || !body.sku || body.price == null) {
-    return NextResponse.json({ error: 'Faltan campos requeridos' }, { status: 400 })
+  if (!body.name) {
+    return NextResponse.json({ error: 'Falta el nombre de la publicación' }, { status: 400 })
   }
 
   let baseSlug = slugify(body.name)

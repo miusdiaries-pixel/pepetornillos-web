@@ -5,8 +5,8 @@ import { signOut } from 'next-auth/react'
 
 const links = [
   { href: '/admin', label: 'Resumen' },
-  { href: '/admin/productos', label: 'Productos' },
-  { href: '/admin/pedidos', label: 'Pedidos' },
+  { href: '/admin/productos', label: 'Galería' },
+  { href: '/admin/configuracion', label: 'Configuración' },
 ]
 
 export default function AdminLayout({ children }) {
@@ -18,7 +18,7 @@ export default function AdminLayout({ children }) {
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-steel-200 pb-4">
         <div>
           <span className="font-mono text-xs uppercase tracking-widest text-signal">Panel administrativo</span>
-          <h1 className="font-display text-2xl font-bold uppercase text-steel-900">Pepetornillos</h1>
+          <h1 className="font-display text-2xl font-bold uppercase text-steel-900">Pepe Autornillos</h1>
         </div>
         <nav className="flex gap-4 text-sm font-semibold uppercase tracking-wide">
           {links.map((l) => (

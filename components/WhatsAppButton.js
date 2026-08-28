@@ -2,7 +2,7 @@
 
 const PHONE = '573102798151'
 
-export default function WhatsAppButton({ text = 'Hola, quiero información sobre repuestos y tornillería.' }) {
+export default function WhatsAppButton({ text = 'Hola Luis, quiero cotizar un repuesto.' }) {
   const url = `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`
   return (
     <a
