@@ -145,7 +145,7 @@ export default async function HomePage() {
         <span className="font-mono text-xs uppercase tracking-widest text-signal">Cómo llegar</span>
         <h2 className="mb-6 font-display text-2xl font-bold uppercase text-steel-900 sm:text-3xl">Ubicación</h2>
         <MapEmbed />
-        <p className="mt-3 text-sm text-steel-600">Kr 24 #4-26, Bogotá — Lun a Vie 8:00–18:00, Sáb 8:00–14:00.</p>
+        <p className="mt-3 text-sm text-steel-600">Kr 24 #4-26, Bogotá — Lun a Sáb 8:00–18:00, Dom 8:00–14:00.</p>
       </section>
 
       {/* CTA FINAL */}

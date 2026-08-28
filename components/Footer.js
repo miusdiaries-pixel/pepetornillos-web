@@ -14,9 +14,8 @@ export default function Footer() {
         <div>
           <h4 className="text-xs font-bold uppercase tracking-widest text-steel-400">Horario</h4>
           <ul className="mt-3 space-y-1 text-sm font-mono">
-            <li>Lun – Vie: 8:00 – 18:00</li>
-            <li>Sábado: 8:00 – 14:00</li>
-            <li>Domingo: Cerrado</li>
+            <li>Lun – Sáb: 8:00 – 18:00</li>
+            <li>Domingo: 8:00 – 14:00</li>
           </ul>
         </div>
         <div>
