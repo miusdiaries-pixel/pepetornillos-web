@@ -53,7 +53,7 @@ export default function GaleriaPage() {
             {products.length === 0 ? 'Galería en construcción' : 'Sin resultados en esta categoría'}
           </p>
           <p className="mt-2 text-sm text-steel-500">Escríbenos por WhatsApp y te contamos qué tenemos disponible.</p>
-          <a href={`https://wa.me/${PHONE}`} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block rounded bg-[#25D366] px-5 py-2.5 text-sm font-bold uppercase text-white">
+          <a href={`https://wa.me/${PHONE}`} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block rounded bg-signal px-5 py-2.5 text-sm font-bold uppercase text-white">
             Escribir por WhatsApp
           </a>
         </div>

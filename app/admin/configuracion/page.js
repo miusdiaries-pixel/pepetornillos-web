@@ -5,6 +5,7 @@ import ImageUploader from '@/components/admin/ImageUploader'
 export default function ConfiguracionPage() {
   const [ownerName, setOwnerName] = useState('Luis Varón')
   const [ownerPhoto, setOwnerPhoto] = useState('')
+  const [heroImage, setHeroImage] = useState('')
   const [loading, setLoading] = useState(true)
   const [saving, setSaving] = useState(false)
   const [msg, setMsg] = useState('')
@@ -15,6 +16,7 @@ export default function ConfiguracionPage() {
       .then((data) => {
         if (data.ownerName) setOwnerName(data.ownerName)
         if (data.ownerPhoto) setOwnerPhoto(data.ownerPhoto)
+        if (data.heroImage) setHeroImage(data.heroImage)
       })
       .finally(() => setLoading(false))
   }, [])
@@ -25,7 +27,7 @@ export default function ConfiguracionPage() {
     const res = await fetch('/api/settings', {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ownerName, ownerPhoto }),
+      body: JSON.stringify({ ownerName, ownerPhoto, heroImage }),
     })
     setSaving(false)
     setMsg(res.ok ? 'Cambios guardados. Ya se ve en el inicio del sitio.' : 'Ocurrió un error al guardar.')
@@ -38,6 +40,7 @@ export default function ConfiguracionPage() {
       <h2 className="mb-6 font-display text-xl font-bold uppercase text-steel-900">Configuración del sitio</h2>
 
       <div className="space-y-6 rounded border border-steel-200 bg-white p-6">
+        <ImageUploader value={heroImage} onChange={setHeroImage} label="Foto del aviso / portada (inicio del sitio)" />
         <ImageUploader value={ownerPhoto} onChange={setOwnerPhoto} label="Foto de perfil (sección 'Nosotros')" />
 
         <div>

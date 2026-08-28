@@ -50,7 +50,7 @@ export default async function HomePage() {
               <a
                 href={`https://wa.me/${PHONE}?text=${encodeURIComponent('Hola, quiero cotizar un repuesto.')}`}
                 target="_blank" rel="noopener noreferrer"
-                className="flex items-center gap-2 rounded bg-[#25D366] px-6 py-3 font-display text-sm font-bold uppercase tracking-wide text-white hover:brightness-105"
+                className="flex items-center gap-2 rounded bg-signal px-6 py-3 font-display text-sm font-bold uppercase tracking-wide text-white hover:bg-signal-dark"
               >
                 Cotizar por WhatsApp
               </a>
@@ -60,8 +60,11 @@ export default async function HomePage() {
             </div>
           </div>
 
-          <div className="hidden md:block">
-            {heroImages.length > 0 ? (
+          <div>
+            {settings?.heroImage ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={settings.heroImage} alt="Aviso del almacén Pepe Autornillos" className="hex-corner w-full object-cover shadow-2xl" />
+            ) : heroImages.length > 0 ? (
               <div className="grid grid-cols-2 gap-3">
                 {heroImages.map((img, i) => (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -113,7 +116,7 @@ export default async function HomePage() {
             <p className="mx-auto mt-2 max-w-md text-sm text-steel-500">
               Estamos subiendo fotos del almacén. Mientras tanto, escríbenos por WhatsApp y te contamos qué tenemos disponible.
             </p>
-            <a href={`https://wa.me/${PHONE}`} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block rounded bg-[#25D366] px-5 py-2.5 text-sm font-bold uppercase text-white">
+            <a href={`https://wa.me/${PHONE}`} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block rounded bg-signal px-5 py-2.5 text-sm font-bold uppercase text-white">
               Escribir por WhatsApp
             </a>
           </div>

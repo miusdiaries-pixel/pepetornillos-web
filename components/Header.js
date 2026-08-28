@@ -41,7 +41,7 @@ export default function Header() {
             href={`https://wa.me/${PHONE}?text=${encodeURIComponent('Hola, quiero cotizar un repuesto.')}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-2 rounded bg-[#25D366] px-4 py-2 text-sm font-bold uppercase text-white hover:brightness-105 sm:flex"
+            className="hidden items-center gap-2 rounded bg-signal px-4 py-2 text-sm font-bold uppercase text-white hover:bg-signal-dark sm:flex"
           >
             Cotizar
           </a>

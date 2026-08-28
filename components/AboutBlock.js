@@ -28,7 +28,7 @@ export default function AboutBlock({ photo, name = 'Luis Varón' }) {
               href={`https://wa.me/${PHONE}?text=${encodeURIComponent('Hola Luis, quiero hacer una cotización.')}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded bg-[#25D366] px-5 py-2.5 text-sm font-bold uppercase text-white hover:brightness-105"
+              className="rounded bg-signal px-5 py-2.5 text-sm font-bold uppercase text-white hover:bg-signal-dark"
             >
               Cotizar por WhatsApp
             </a>
