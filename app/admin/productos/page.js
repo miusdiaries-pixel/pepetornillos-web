@@ -1,10 +1,16 @@
 import Link from 'next/link'
 import { connectDB } from '@/lib/db'
 import Product from '@/models/Product'
+import { getServerSession } from 'next-auth'
+import { authOptions } from '@/lib/authOptions'
+import { redirect } from 'next/navigation'
 
 export const dynamic = 'force-dynamic'
 
 export default async function AdminProductsPage() {
+  const session = await getServerSession(authOptions)
+  if (!session) redirect('/admin/login')
+
   await connectDB()
   const products = await Product.find({}).sort({ createdAt: -1 }).lean()
 

@@ -1,10 +1,16 @@
 import { connectDB } from '@/lib/db'
 import Product from '@/models/Product'
 import Link from 'next/link'
+import { getServerSession } from 'next-auth'
+import { authOptions } from '@/lib/authOptions'
+import { redirect } from 'next/navigation'
 
 export const dynamic = 'force-dynamic'
 
 export default async function AdminDashboard() {
+  const session = await getServerSession(authOptions)
+  if (!session) redirect('/admin/login')
+
   await connectDB()
   const [total, active, featured] = await Promise.all([
     Product.countDocuments({}),
