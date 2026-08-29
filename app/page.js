@@ -11,7 +11,8 @@ export const dynamic = 'force-dynamic'
 const PHONE = '573102798151'
 
 const categories = [
-  'Frenos', 'Correas', 'Suspensión', 'Motor', 'Eléctrico', 'Carrocería', 'Tornillería', 'Y mucho más',
+  'Frenos', 'Correas', 'Suspensión', 'Motor', 'Cajas y transmisión', 'Eléctrico',
+  'Carrocería', 'Tornillería', 'Diésel y gasolina', 'Accesorios', 'Lujos', 'Y mucho más',
 ]
 
 async function getData() {
@@ -43,8 +44,9 @@ export default async function HomePage() {
               De todo para<br />tu carro.
             </h1>
             <p className="mt-5 max-w-md text-steel-300">
-              Repuestos, autopartes, correas y tornillería automotriz — original y de todas las
-              referencias. <strong className="text-white">¿No lo ves en la galería? Pregúntanos, seguro lo conseguimos.</strong>
+              Repuestos, autopartes para diésel y gasolina, motores, cajas y transmisión,
+              correas, tornillería, accesorios y lujos — original y de todas las referencias.{' '}
+              <strong className="text-white">¿No lo ves en la galería? Pregúntanos, seguro lo conseguimos.</strong>
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a

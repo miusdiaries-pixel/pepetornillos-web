@@ -20,7 +20,8 @@ export default function AboutBlock({ photo, name = 'Luis Varón' }) {
           <span className="font-mono text-xs uppercase tracking-[0.2em] text-gold">Quién te atiende</span>
           <p className="mt-2 text-lg leading-relaxed">
             Mi nombre es <strong className="text-white">{name}</strong>, distribuyo todo tipo de repuestos,
-            autopartes, correas y tornillería automotriz — <strong className="text-white">original y de todas las referencias</strong>.
+            autopartes para diésel y gasolina, motores, cajas y transmisión, correas, tornillería
+            automotriz, accesorios y lujos — <strong className="text-white">original y de todas las referencias</strong>.
             Si no lo tengo en el momento, lo consigo. Escríbeme directo y te cotizo al instante.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">

@@ -11,7 +11,7 @@ const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500', '600
 
 export const metadata = {
   title: 'Pepe Autornillos — Repuestos y Autopartes en Bogotá',
-  description: 'Todo tipo de repuestos, autopartes, correas y tornillería automotriz. Si no lo tenemos, lo conseguimos. Cotiza directo por WhatsApp.',
+  description: 'Repuestos, autopartes para diésel y gasolina, motores, cajas y transmisión, correas, tornillería, accesorios y lujos. Si no lo tenemos, lo conseguimos. Cotiza directo por WhatsApp.',
 }
 
 export default function RootLayout({ children }) {
