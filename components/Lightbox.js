@@ -5,6 +5,8 @@ const PHONE = '573102798151'
 
 export default function Lightbox({ product, onClose }) {
   useEffect(() => {
+    if (!product) return
+
     function onKey(e) {
       if (e.key === 'Escape') onClose()
     }
@@ -14,7 +16,7 @@ export default function Lightbox({ product, onClose }) {
       document.removeEventListener('keydown', onKey)
       document.body.style.overflow = ''
     }
-  }, [onClose])
+  }, [product, onClose])
 
   if (!product) return null
 
