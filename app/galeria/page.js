@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react'
 import GalleryCard from '@/components/GalleryCard'
+import Lightbox from '@/components/Lightbox'
 
 const PHONE = '573102798151'
 
@@ -8,6 +9,7 @@ export default function GaleriaPage() {
   const [products, setProducts] = useState([])
   const [loading, setLoading] = useState(true)
   const [category, setCategory] = useState('')
+  const [selected, setSelected] = useState(null)
 
   useEffect(() => {
     setLoading(true)
@@ -23,7 +25,7 @@ export default function GaleriaPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
       <h1 className="font-display text-3xl font-bold uppercase text-steel-900">Galería</h1>
-      <p className="mt-1 text-steel-600">Toca cualquier foto para cotizarla directo por WhatsApp.</p>
+      <p className="mt-1 text-steel-600">Toca cualquier foto para verla ampliada y cotizarla por WhatsApp.</p>
 
       {categories.length > 0 && (
         <div className="mt-6 flex flex-wrap gap-2">
@@ -60,10 +62,12 @@ export default function GaleriaPage() {
       ) : (
         <div className="mt-8 columns-2 gap-4 sm:columns-3 lg:columns-4">
           {filtered.map((p) => (
-            <GalleryCard key={p._id} product={p} />
+            <GalleryCard key={p._id} product={p} onSelect={setSelected} />
           ))}
         </div>
       )}
+
+      <Lightbox product={selected} onClose={() => setSelected(null)} />
     </div>
   )
 }

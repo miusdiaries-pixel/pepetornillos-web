@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { connectDB } from '@/lib/db'
 import Product from '@/models/Product'
 import Settings from '@/models/Settings'
-import GalleryCard from '@/components/GalleryCard'
+import GalleryPreview from '@/components/GalleryPreview'
 import AboutBlock from '@/components/AboutBlock'
 import MapEmbed from '@/components/MapEmbed'
 
@@ -123,11 +123,7 @@ export default async function HomePage() {
             </a>
           </div>
         ) : (
-          <div className="columns-2 gap-4 sm:columns-3 lg:columns-4">
-            {gallery.map((p) => (
-              <GalleryCard key={p._id} product={p} />
-            ))}
-          </div>
+          <GalleryPreview products={gallery} />
         )}
 
         <div className="mt-8 text-center sm:hidden">
